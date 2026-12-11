@@ -4,16 +4,14 @@ import qrcode.image.svg
 from PIL import Image, ImageDraw, ImageFont
 
 # Target URL - PRODUCTION ZERO LOCALHOST
-CATALOGUE_URL = "https://dataengineer-irfan.github.io/RAIS-AGENCIES/catalogue.html"
+CATALOGUE_URL = "https://rais-agencies-rct.github.io/catalogue.html"
 
 # Output directories
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBLIC_IMG_DIR = os.path.join(BASE_DIR, "public", "images")
 DIST_IMG_DIR = os.path.join(BASE_DIR, "dist", "images")
-BACKEND_IMG_DIR = os.path.join(os.path.dirname(BASE_DIR), "rais-growth-engine", "backend", "static", "images")
-ARTIFACT_DIR = r"C:\Users\affra\.gemini\antigravity\brain\483395d4-8829-4550-8a6a-7ddd35200683"
 
-for d in [PUBLIC_IMG_DIR, DIST_IMG_DIR, BACKEND_IMG_DIR, ARTIFACT_DIR]:
+for d in [PUBLIC_IMG_DIR, DIST_IMG_DIR]:
     os.makedirs(d, exist_ok=True)
 
 print(f"Target URL: {CATALOGUE_URL}")
@@ -82,7 +80,7 @@ draw.text((card_w // 2, 70), "RAIS AGENCIES", fill="#ffffff", font=font_title_bo
 draw.text((card_w // 2, 135), "WHOLESALE FOOD SERVICE DISTRIBUTION HUB", fill="#38bdf8", font=font_badge, anchor="mm")
 
 # Subtitle Card
-draw.text((card_w // 2, 240), "SCAN FOR COMPLETE 90-SKU PRODUCT CATALOGUE", fill="#fcd34d", font=font_h2, anchor="mm")
+draw.text((card_w // 2, 240), "SCAN FOR COMPLETE 100-SKU PRODUCT CATALOGUE", fill="#fcd34d", font=font_h2, anchor="mm")
 draw.text((card_w // 2, 285), "Instant Wholesale Pricing, Stock Availability & Cold-Chain Orders", fill="#94a3b8", font=font_small, anchor="mm")
 
 # Category Pills Background
@@ -124,7 +122,7 @@ draw.text((card_w // 2, badge_y), "POINT PHONE CAMERA TO SCAN", fill="#ffffff", 
 brand_y = badge_y + 80
 draw.text((card_w // 2, brand_y), "OFFICIAL COMMERCIAL FOOD SERVICE PARTNERS", fill="#64748b", font=font_small, anchor="mm")
 brands_line = "AMUL  *  MILKY MIST  *  DEL MONTE  *  ITC MASTER CHEF  *  TRIKEN  *  GODREJ"
-draw.text((card_w // 2, brand_y + 40), brands_line, fill="#e2e8f0", font=font_h2, anchor="mm")
+draw.text((card_w // 2, brand_y + 40), brands_line, fill="#e2e8f0", font=font_body, anchor="mm")
 
 # Depot & Ordering Information Card
 footer_top = brand_y + 100
@@ -140,13 +138,12 @@ standee_path = os.path.join(PUBLIC_IMG_DIR, "catalogue_qr_standee_card.png")
 card.save(standee_path, "PNG", dpi=(300, 300))
 print(f"Generated Print-Ready Standee Card: {standee_path} ({card.size})")
 
-# Copy generated files to dist, backend, and artifact dir
+# Copy generated files to dist
 import shutil
 for f in ["catalogue_qr_code.png", "catalogue_qr_code.svg", "catalogue_qr_standee_card.png"]:
     src = os.path.join(PUBLIC_IMG_DIR, f)
-    for target_dir in [DIST_IMG_DIR, BACKEND_IMG_DIR, ARTIFACT_DIR]:
-        dst = os.path.join(target_dir, f)
-        shutil.copy2(src, dst)
-        print(f"Copied {f} -> {dst}")
+    dst = os.path.join(DIST_IMG_DIR, f)
+    shutil.copy2(src, dst)
+    print(f"Copied {f} -> {dst}")
 
 print("QR Code generation complete!")
