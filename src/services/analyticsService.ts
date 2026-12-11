@@ -216,7 +216,7 @@ export class AnalyticsService {
 
       const subpath = path.replace(/[^a-zA-Z0-9_-]/g, '_');
       const img = new Image();
-      img.src = `https://hits.sh/dataengineer-irfan.github.io/RAIS-AGENCIES/${subpath}.svg?style=flat&r=${Date.now()}`;
+      img.src = `https://hits.sh/rais-agencies-rct.github.io/${subpath}.svg?style=flat&r=${Date.now()}`;
     } catch {
       // Ignore background image load errors
     }
@@ -230,7 +230,7 @@ export class AnalyticsService {
     let catalogueHits = 0;
 
     try {
-      const resp = await fetch('https://hits.sh/dataengineer-irfan.github.io/RAIS-AGENCIES.svg?nocache=' + Date.now());
+      const resp = await fetch('https://hits.sh/rais-agencies-rct.github.io.svg?nocache=' + Date.now());
       if (resp.ok) {
         const svg = await resp.text();
         const matches = svg.match(/>([0-9,]+)</g);
@@ -244,7 +244,7 @@ export class AnalyticsService {
     }
 
     try {
-      const resp = await fetch('https://hits.sh/dataengineer-irfan.github.io/RAIS-AGENCIES/catalogue_html.svg?nocache=' + Date.now());
+      const resp = await fetch('https://hits.sh/rais-agencies-rct.github.io/catalogue_html.svg?nocache=' + Date.now());
       if (resp.ok) {
         const svg = await resp.text();
         const matches = svg.match(/>([0-9,]+)</g);

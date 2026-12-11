@@ -27,14 +27,14 @@ export function assetUrl(path: string | undefined | null): string {
   const normalizedBase = base.endsWith('/') ? base : `${base}/`;
   
   // If the path already starts with the base path, return it directly (idempotent)
-  if (path.startsWith(normalizedBase) || (base !== '/' && path.startsWith(base))) {
+  if (normalizedBase !== '/' && (path.startsWith(normalizedBase) || path.startsWith(base))) {
     return path;
   }
-  if (path.startsWith('/RAIS-AGENCIES/') || path.startsWith('/RAIS-AGENCIES')) {
-    return path;
+  if (path.startsWith('/RAIS-AGENCIES/')) {
+    return `${normalizedBase}${path.slice('/RAIS-AGENCIES/'.length)}`;
   }
   if (path.startsWith('RAIS-AGENCIES/')) {
-    return `/${path}`;
+    return `${normalizedBase}${path.slice('RAIS-AGENCIES/'.length)}`;
   }
 
   // Strip leading slash from asset path to prevent domain-root browser override

@@ -166,7 +166,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <div className="flex items-center gap-2.5">
                 <FileText className="w-4 h-4 text-amber-400 flex-shrink-0" />
                 <a
-                  href="/RAIS-AGENCIES/catalogue.html"
+                  href={assetUrl('/catalogue.html')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-amber-400 hover:text-amber-300 font-bold text-xs"

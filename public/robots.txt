@@ -9,4 +9,4 @@ Disallow: /#/automation
 Disallow: /#/admin
 
 # Sitemaps
-Sitemap: https://dataengineer-irfan.github.io/RAIS-AGENCIES/sitemap.xml
+Sitemap: https://rais-agencies-rct.github.io/sitemap.xml

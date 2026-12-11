@@ -158,7 +158,7 @@ export const ContactPage: React.FC = () => {
                   View complete product list, pack sizes & specifications online:
                 </p>
                 <a
-                  href="/RAIS-AGENCIES/catalogue.html"
+                  href={assetUrl('/catalogue.html')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 mt-2 text-xs font-bold text-amber-300 hover:text-white transition-colors"

@@ -634,10 +634,10 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
                 Scan with smartphone camera to open live catalogue
               </p>
               <div className="mt-3 flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-mono text-slate-300 max-w-full overflow-hidden text-ellipsis">
-                <span className="truncate">https://dataengineer-irfan.github.io/RAIS-AGENCIES/catalogue.html</span>
+                <span className="truncate">https://rais-agencies-rct.github.io/catalogue.html</span>
                 <button
                   onClick={() => {
-                    navigator.clipboard.writeText('https://dataengineer-irfan.github.io/RAIS-AGENCIES/catalogue.html');
+                    navigator.clipboard.writeText('https://rais-agencies-rct.github.io/catalogue.html');
                     setCopiedLink(true);
                     setTimeout(() => setCopiedLink(false), 2500);
                   }}

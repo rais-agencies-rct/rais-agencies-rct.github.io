@@ -4,18 +4,18 @@
 
   <!-- Home Showroom with Geotagged Shop & Depot Photos -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/</loc>
+    <loc>https://rais-agencies-rct.github.io/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/images/ref-assets/rais_storefront_official.jpg</image:loc>
+      <image:loc>https://rais-agencies-rct.github.io/images/ref-assets/rais_storefront_official.jpg</image:loc>
       <image:title>RAIS Agencies Wholesale Depot Storefront Sundupalli Road Rayachoty</image:title>
       <image:caption>Official storefront of RAIS Agencies Wholesale Frozen Foods beside Indel Money Bank on Sundupalli Road, Rayachoty</image:caption>
       <image:geo_location>Rayachoty, Andhra Pradesh, India</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/images/ref-assets/rais_location_indel_bank_route.jpg</image:loc>
+      <image:loc>https://rais-agencies-rct.github.io/images/ref-assets/rais_location_indel_bank_route.jpg</image:loc>
       <image:title>RAIS Agencies Location Map and Street Landmark Rayachoty</image:title>
       <image:caption>Route map and landmark showing RAIS Agencies beside Indel Money Bank on Sundupalli Road, Rayachoty</image:caption>
       <image:geo_location>Rayachoty, Andhra Pradesh, India</image:geo_location>
@@ -24,7 +24,7 @@
 
   <!-- Product Landing Page: Milky Mist Diced Mozzarella Cheese 2kg Rayachoty -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/milky-mist-mozzarella-cheese-2kg-rayachoty.html</loc>
+    <loc>https://rais-agencies-rct.github.io/milky-mist-mozzarella-cheese-2kg-rayachoty.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -32,18 +32,18 @@
 
   <!-- Product Landing Page: Del Monte Foodcraft Chocolate Syrup & Mrs. Foodrite Chocolate Dressing 1.3 kg -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/chocolate-syrup-dressing-rayachoty.html</loc>
+    <loc>https://rais-agencies-rct.github.io/chocolate-syrup-dressing-rayachoty.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/assets/products/delmonte_foodcraft_chocolate_syrup.jpg</image:loc>
+      <image:loc>https://rais-agencies-rct.github.io/assets/products/delmonte_foodcraft_chocolate_syrup.jpg</image:loc>
       <image:title>Del Monte Foodcraft Chocolate Syrup Wholesale in Rayachoty</image:title>
       <image:caption>Del Monte Foodcraft Chocolate Syrup 1kg squeeze bottle stocked at RAIS Agencies Rayachoty</image:caption>
       <image:geo_location>Rayachoty, Andhra Pradesh, India</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/assets/products/mrs_foodrite_chocolate_dressing_1_3kg.jpg</image:loc>
+      <image:loc>https://rais-agencies-rct.github.io/assets/products/mrs_foodrite_chocolate_dressing_1_3kg.jpg</image:loc>
       <image:title>Mrs. Foodrite Chocolate Dressing 1.3 kg in Rayachoty</image:title>
       <image:caption>Mrs. Foodrite Chocolate Dressing 1.3 kg commercial bottle stocked at RAIS Agencies Rayachoty</image:caption>
       <image:geo_location>Rayachoty, Andhra Pradesh, India</image:geo_location>
@@ -52,7 +52,7 @@
 
   <!-- 1-Tap Connect Hub (WhatsApp, Maps, Full Catalogue, Social) -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/connect.html</loc>
+    <loc>https://rais-agencies-rct.github.io/connect.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -60,7 +60,7 @@
 
   <!-- Proximity Geo-Silo: Madanapalle B2B Supply Hub -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/wholesale-frozen-foods-madanapalle.html</loc>
+    <loc>https://rais-agencies-rct.github.io/wholesale-frozen-foods-madanapalle.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -68,7 +68,7 @@
 
   <!-- Proximity Geo-Silo: Kadapa Regional Restaurant Supplies -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/restaurant-supplies-kadapa.html</loc>
+    <loc>https://rais-agencies-rct.github.io/restaurant-supplies-kadapa.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -76,7 +76,7 @@
 
   <!-- Proximity Geo-Silo: Rajampet Packaging & Frozen Food -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/pizza-packaging-rajampet.html</loc>
+    <loc>https://rais-agencies-rct.github.io/pizza-packaging-rajampet.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -84,7 +84,7 @@
 
   <!-- Static Wholesale Product Catalogue (No Prices) -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/RAIS_Product_Catalogue_No_Prices.html</loc>
+    <loc>https://rais-agencies-rct.github.io/RAIS_Product_Catalogue_No_Prices.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -92,21 +92,21 @@
 
   <!-- Static Standalone B2B Catalogue (Print & WhatsApp Ready) -->
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/catalogue.html</loc>
+    <loc>https://rais-agencies-rct.github.io/catalogue.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
 
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/privacy.html</loc>
+    <loc>https://rais-agencies-rct.github.io/privacy.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
   </url>
 
   <url>
-    <loc>https://dataengineer-irfan.github.io/RAIS-AGENCIES/terms.html</loc>
+    <loc>https://rais-agencies-rct.github.io/terms.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
