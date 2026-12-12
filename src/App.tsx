@@ -69,7 +69,7 @@ const PAGE_SEO: Record<string, { title: string; description: string }> = {
   },
   connect: {
     title: '1-QR Smart Connect Hub | Website, WhatsApp, Maps, IG, YT & FB — RAIS Agencies',
-    description: 'One-tap access to RAIS Agencies Rayachoty: WhatsApp ordering (9347453135), 96-SKU catalogue, Google Maps reviews, Instagram, YouTube & Facebook.'
+    description: 'One-tap access to RAIS Agencies Rayachoty: WhatsApp ordering (9347453135), 100+ SKU catalogue, Google Maps reviews, Instagram, YouTube & Facebook.'
   },
   legal: {
     title: 'Terms of Wholesale Supply & Cold Chain Quality Guarantee | RAIS Agencies',

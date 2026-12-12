@@ -128,6 +128,55 @@ def main():
         resized = qr_png.resize((inner, inner), Image.Resampling.LANCZOS)
         st.paste(resized, (1200 - inner // 2, 1471 - inner // 2))
         sdraw = ImageDraw.Draw(st)
+        # Update subtitle under "1 QR FOR EVERYTHING" to reflect main priorities + 100+ SKUs
+        sdraw.rectangle([300, 652, 2100, 718], fill=(10, 17, 32))
+        f_sub_hdr = _load_font(True, 34)
+        sdraw.text(
+            (1200, 684),
+            "WhatsApp Order · Google Review · Instagram · 100+ SKUs · Maps · YouTube · Facebook",
+            fill="#f5c842",
+            font=f_sub_hdr,
+            anchor="mm",
+        )
+
+        # Redraw 6 pill badges below "SCAN ONCE TO ORDER, REVIEW OR FOLLOW" (Row 1 = main priorities)
+        sdraw.rectangle([280, 2325, 2120, 2575], fill=(10, 17, 32))
+        f_pill = _load_font(True, 32)
+        pills_row1 = [
+            ("WhatsApp Order", "#22c55e"),
+            ("Google 5-Star Review", "#f5c842"),
+            ("Instagram", "#ec4899"),
+        ]
+        pills_row2 = [
+            ("Website & 100+ SKUs", "#22d3ee"),
+            ("YouTube Shorts", "#ef4444"),
+            ("Facebook Page", "#3b82f6"),
+        ]
+        for row_idx, row_items in enumerate((pills_row1, pills_row2)):
+            cy_pill = 2385 if row_idx == 0 else 2495
+            widths = []
+            for label, _ in row_items:
+                bbox = sdraw.textbbox((0, 0), label, font=f_pill)
+                widths.append((bbox[2] - bbox[0]) + 110)
+            gap = 34
+            total_w = sum(widths) + gap * (len(widths) - 1)
+            x_cur = 1200 - total_w // 2
+            for (label, color), pw in zip(row_items, widths):
+                ph = 74
+                sdraw.rounded_rectangle(
+                    [x_cur, cy_pill - ph // 2, x_cur + pw, cy_pill + ph // 2],
+                    radius=ph // 2,
+                    fill=(15, 27, 56),
+                    outline=color,
+                    width=3,
+                )
+                sdraw.ellipse(
+                    [x_cur + 24, cy_pill - 10, x_cur + 44, cy_pill + 10],
+                    fill=color,
+                )
+                sdraw.text((x_cur + 58, cy_pill), label, fill="#f8fafc", font=f_pill, anchor="lm")
+                x_cur += pw + gap
+
         sdraw.rectangle([240, 2866, 2160, 2945], fill=(10, 17, 32))
         f_foot = _load_font(True, 34)
         sdraw.text(

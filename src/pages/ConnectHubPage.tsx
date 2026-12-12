@@ -356,7 +356,7 @@ export const ConnectHubPage: React.FC<ConnectHubPageProps> = ({
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {/* Website & Interactive 96-SKU Catalogue Card */}
+            {/* Website & Interactive 100+ SKU Catalogue Card */}
             <div className="p-5 rounded-2xl border border-cyan-500/40 bg-cyan-500/10 hover:border-cyan-400 transition-all flex flex-col justify-between gap-4">
               <div className="flex items-start gap-3.5">
                 <div className="p-3 rounded-xl border bg-cyan-500/20 text-cyan-300 border-cyan-400/40 shrink-0">
@@ -364,7 +364,7 @@ export const ConnectHubPage: React.FC<ConnectHubPageProps> = ({
                 </div>
                 <div>
                   <h3 className="text-base font-extrabold text-white">
-                    {lang === 'te' ? 'వెబ్‌సైట్ & 96 ప్రొడక్ట్ కేటలాగ్' : 'Website & 96-SKU Catalogue'}
+                    {lang === 'te' ? 'వెబ్‌సైట్ & 100+ ప్రొడక్ట్ కేటలాగ్' : 'Website & 100+ SKU Catalogue'}
                   </h3>
                   <p className="text-xs text-slate-300 mt-0.5">
                     {CATEGORIES.length} Categories • Frozen Snacks, Cheese, Sauces & Packaging

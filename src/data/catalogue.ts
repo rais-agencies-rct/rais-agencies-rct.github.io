@@ -437,7 +437,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '04061000',
     price: 460.0,
-    image: '/assets/enhanced_insta_photos/03_Dairy_Cheese/milky_mist_mozzarella_diced_packs.jpg',
+    image: '/assets/products/milky_mist_mozzarella_1kg.jpg',
     isFeatured: true,
     description: "Milky Mist IQF Diced Mozzarella Pizza Cheese (1 KG commercial pouch, medium fat cow milk). Free-flowing diced cubes for zero clumping, elastic stretch & golden melt on pizzas, pasta bakes & garlic bread in Rayachoty.",
     keywords: ["milky mist diced mozzarella", "diced cheese 1kg", "mozzarella cheese diced 1kg", "pizza cheese 1kg", "shredded mozzarella", "near me"]
@@ -714,7 +714,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '8g Pkt Dispenser',
     hsn: '21039090',
     price: 75.2,
-    image: '/assets/products/ketchup_sachets_hd.jpg',
+    image: '/assets/products/mayank_gold_ketchup_9g.jpg',
     isFeatured: false,
     description: "Del Monte single-serve Tomato Ketchup 8g Sachets (commercial dispenser box). Hygienic takeaway tomato ketchup pouches for pizza delivery, burger boxes & cloud kitchens in Rayachoty.",
     keywords: ["ketchup sachets", "8g ketchup packet", "Del Monte sachets", "takeaway ketchup pouch"]
@@ -812,7 +812,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '21039090',
     price: 65.0,
-    image: '/assets/products/foodrite_tomato_ketchup_hd.jpg',
+    image: '/assets/products/foodrite_tomato_ketchup_1kg.jpg',
     isFeatured: false,
     description: "Foodrite Commercial Tomato Ketchup (1 KG pack). High-value tangy ketchup pouch tailored for fast food carts, snacks & sandwich outlets in Rayachoty.",
     keywords: ["Foodrite tomato ketchup", "1kg tomato sauce", "fast food ketchup"]
@@ -840,7 +840,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '5kg Can',
     hsn: '21039090',
     price: 360.0,
-    image: '/assets/enhanced_insta_photos/04_Sauces_Condiments/bulk_5l_chilli_sauces_vinegar_cans.jpg',
+    image: '/assets/products/foodrite_tomato_ketchup_5kg_can.jpg',
     isFeatured: false,
     description: "Foodrite Commercial Tomato Ketchup (5 KG bulk can / jar). High-economy canteen & hotel tomato ketchup supply across Rayachoty & Annamayya District.",
     keywords: ["5kg tomato ketchup can", "bulk hotel tomato sauce", "Foodrite ketchup 5kg"]
@@ -1342,7 +1342,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '100 Nos',
     hsn: '48192020',
     price: 350.0,
-    image: '/assets/products/burger_pastry_boxes_trio.jpg',
+    image: '/assets/products/chicken_box_4_5x8.jpg',
     isFeatured: true,
     description: "Printed Food-Grade Clamshell Burger & Pastry Box (4x4 inch, 100 Nos pack). Grease-resistant fold-lock takeaway cartons ideal for single burgers, puffs & pastries across Rayachoty.",
     keywords: ["4x4 burger box", "pastry box", "clamshell box", "takeaway burger packaging", "100 nos"]
