@@ -1203,7 +1203,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '09109929',
     price: 350.0,
-    image: '/images/products/chilli_powder.jpg',
+    image: '/assets/products/chilli_powder_depot_real.jpg',
     isFeatured: false,
     description: "Pure ground Red Chilly Powder (1 KG commercial pack). Bright natural colour and balanced pungency for commercial kitchen curries, fryums & marinades across Rayachoty.",
     keywords: ["chilly powder", "red chilli powder 1kg", "mirchi powder", "bulk kitchen spices"]
@@ -1217,7 +1217,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '09109929',
     price: 380.0,
-    image: '/assets/products/enhanced_spices-002.jpg',
+    image: '/assets/products/chilli_powder_depot_real.jpg',
     isFeatured: false,
     description: "Premium No.1 Pickle Grade Red Chilly Powder (1 KG pack). Extra-vibrant deep red spice powder tailored for restaurant gravies, tandoori marinades & commercial pickling in Rayachoty.",
     keywords: ["pickle chilli powder", "No 1 chilly powder", "tandoori red chilli", "1kg"]
@@ -1231,7 +1231,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '09109929',
     price: 260.0,
-    image: '/assets/products/enhanced_spices-003.jpg',
+    image: '/assets/products/coriander_powder_depot_real.jpg',
     isFeatured: false,
     description: "Pure Aroma Ground Coriander (Dhaniya) Powder (1 KG commercial pack). Freshly milled aromatic base spice for hotel curries, gravies & masala blends in Rayachoty.",
     keywords: ["coriander powder", "dhaniya powder 1kg", "commercial masala powder"]
@@ -1273,7 +1273,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '09109929',
     price: 200.0,
-    image: '/images/products/turmeric_powder.jpg',
+    image: '/assets/products/turmeric_powder_depot_real.jpg',
     isFeatured: false,
     description: "Pure vibrant Haldi / Turmeric Powder (1 KG commercial pack). High-curcumin commercial grade turmeric for restaurants, caterers & kitchen marinations across Rayachoty.",
     keywords: ["turmeric powder", "haldi powder 1kg", "bulk commercial spices"]
