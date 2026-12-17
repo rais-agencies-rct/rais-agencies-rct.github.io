@@ -297,7 +297,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '20041000',
     price: 350.0,
-    image: '/images/products/itc_cheesy_corn_triangles.webp',
+    image: '/assets/products/itc_cheesy_corn_triangles_real.jpg',
     isFeatured: true,
     description: "ITC Master Chef Cheesy Corn Triangles (1 KG commercial pack). Crunchy golden triangle bites bursting with sweet corn and melted cheese for cafe combos in Rayachoty.",
     keywords: ["cheesy corn triangles", "ITC Master Chef", "corn cheese nuggets", "frozen veg snack"]
@@ -325,7 +325,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1.02 KG',
     hsn: '20041000',
     price: 530.0,
-    image: '/assets/products/itc_spicy_paneer_patty_hd.jpg',
+    image: '/assets/products/godrej_yummiez_paneer_patty_real.jpg',
     isFeatured: false,
     description: "ITC Master Chef Crunchy Spicy Paneer Burger Patty (1.02 KG commercial pack). Real cottage cheese slab coated in seasoned crisp crumbs for gourmet cafe burgers in Rayachoty.",
     keywords: ["paneer burger patty", "spicy paneer patty", "ITC Master Chef", "frozen burger patty"]
@@ -381,7 +381,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '20041000',
     price: 260.0,
-    image: '/assets/products/enhanced_veg-014.jpg',
+    image: '/assets/products/hyfun_crispy_veggie_bites_1kg.jpg',
     isFeatured: false,
     description: "Crispy Frozen Veggie Balls (1 KG pack). Versatile Manchurian-ready & starter vegetable balls with quick frying convenience for Indo-Chinese & fast food outlets in Rayachoty.",
     keywords: ["veg manchurian balls", "veggie balls", "frozen veg balls", "1kg"]
@@ -479,7 +479,7 @@ const RAW_PRODUCTS: ProductItem[] = [
     pack: '1 KG',
     hsn: '04061000',
     price: 420.0,
-    image: '/assets/products/chill_fill_potato_cheese_shotz_1kg.jpg',
+    image: '/assets/products/chill_fill_potato_cheese_shotz_real.jpg',
     isFeatured: true,
     description: "Chill Fill Potato Cheese Shotz (1 KG commercial pack, 0% trans fat, fry or bake). Golden crispy potato-crust nuggets stuffed with molten cheese — top cafe & QSR bestseller in Rayachoty.",
     keywords: ["potato cheese shots", "potato cheese shotz", "Chill Fill", "1kg cheese shots", "cheese balls", "molten cheese bites"]
